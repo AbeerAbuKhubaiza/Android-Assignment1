@@ -1,0 +1,98 @@
+[
+    {
+        "merged": "com.example.myapplication.app-debug-4:/layout_fragment_1.xml.flat",
+        "source": "com.example.myapplication.app-main-6:/layout/fragment_1.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-4:/layout_activity_main.xml.flat",
+        "source": "com.example.myapplication.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-4:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.myapplication.app-main-6:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-4:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.myapplication.app-main-6:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-4:/layout_fragment_3.xml.flat",
+        "source": "com.example.myapplication.app-main-6:/layout/fragment_3.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-4:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.example.myapplication.app-main-6:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-4:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.myapplication.app-main-6:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-4:/drawable_button_bg.xml.flat",
+        "source": "com.example.myapplication.app-main-6:/drawable/button_bg.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-4:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.myapplication.app-main-6:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-4:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.myapplication.app-main-6:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-4:/mipmap-anydpi-v33_ic_launcher.xml.flat",
+        "source": "com.example.myapplication.app-main-6:/mipmap-anydpi-v33/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-4:/drawable-v24_ic_launcher_foreground.xml.flat",
+        "source": "com.example.myapplication.app-main-6:/drawable-v24/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-4:/xml_backup_rules.xml.flat",
+        "source": "com.example.myapplication.app-main-6:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-4:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.myapplication.app-main-6:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-4:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.example.myapplication.app-main-6:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-4:/layout_fragment_2.xml.flat",
+        "source": "com.example.myapplication.app-main-6:/layout/fragment_2.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-4:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.myapplication.app-main-6:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-4:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.myapplication.app-main-6:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-4:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.example.myapplication.app-main-6:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-4:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.myapplication.app-main-6:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-4:/drawable_edittext_bg.xml.flat",
+        "source": "com.example.myapplication.app-main-6:/drawable/edittext_bg.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-4:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.myapplication.app-main-6:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-4:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.myapplication.app-main-6:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-4:/drawable_baseline_hub_24.xml.flat",
+        "source": "com.example.myapplication.app-main-6:/drawable/baseline_hub_24.xml"
+    }
+]

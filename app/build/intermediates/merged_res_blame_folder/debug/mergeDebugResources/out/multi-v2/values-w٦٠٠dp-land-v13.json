@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.myapplication.app-mergeDebugResources-2:/values-w٦٠٠dp-land-v13/values-w٦٠٠dp-land-v13.xml",
+            "map": [
+                {
+                    "source": "D:\\gradle_cache\\caches\\8.13\\transforms\\e4d2a8a8bb8316e9b7311cc624ba0fef\\transformed\\material-1.5.0\\res\\values-w600dp-land-v13\\values-w600dp-land-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "54",
+                        "endOffsets": "105"
+                    }
+                }
+            ]
+        }
+    ]
+}
